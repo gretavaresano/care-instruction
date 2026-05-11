@@ -1,3 +1,8 @@
+Certo — testi invariati, ho applicato solo gli edit strutturali/CSS.
+
+```html
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
 <section class="ldj-carehub-page">
   <div class="ldj-carehub-shell">
 
@@ -222,51 +227,41 @@
     --ldj-bg: #ffffff;
     --ldj-card-bg: #f7f5f3;
     --ldj-text: #042940;
-    --ldj-gap: 28px;
-    --ldj-shadow: 0 1px 2px rgba(4, 41, 64, 0.04);
-    --ldj-swatch-shadow:
-      inset 1px 1px 2px rgba(255,255,255,0.8),
-      inset -3px -3px 6px rgba(4,41,64,0.08),
-      0 1px 2px rgba(4,41,64,0.04);
+    --ldj-gap: 24px;
 
     background: var(--ldj-bg);
     color: var(--ldj-text);
-    padding: 56px 24px 72px;
+    padding: 64px 24px 80px;
     font-family: "LDJSofia", Arial, sans-serif;
   }
 
+  .ldj-carehub-page * {
+    box-sizing: border-box;
+  }
+
   .ldj-carehub-shell {
-    max-width: 1440px;
+    max-width: 1320px;
     margin: 0 auto;
   }
 
   .ldj-carehub-hero {
     max-width: 760px;
-    margin-bottom: 56px;
-  }
-
-  .ldj-carehub-eyebrow,
-  .ldj-carehub-ruleout__label {
-    margin: 0 0 10px;
-    font-size: 12px;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--ldj-text);
-    font-weight: 700;
+    margin: 0 auto 56px;
+    text-align: center;
   }
 
   .ldj-carehub-title {
-    margin: 0 0 14px;
+    margin: 0 0 18px;
     font-family: "LDJLarish", serif;
-    font-size: clamp(36px, 5vw, 48px);
-    line-height: 0.96;
-    letter-spacing: 0.5px;
+    font-size: clamp(40px, 5vw, 56px);
+    line-height: 0.95;
+    letter-spacing: 0.2px;
     color: var(--ldj-text);
   }
 
   .ldj-carehub-intro {
-    margin: 0;
-    max-width: 650px;
+    margin: 0 auto;
+    max-width: 680px;
     font-size: 16px;
     line-height: 1.6;
     color: var(--ldj-text);
@@ -274,19 +269,31 @@
   }
 
   .ldj-carehub-ruleout {
-    margin-bottom: 56px;
+    max-width: 900px;
+    margin: 0 auto 64px;
+    text-align: center;
   }
 
   .ldj-carehub-ruleout__inner {
-    padding: 30px;
+    padding: 36px;
     background: var(--ldj-card-bg);
+  }
+
+  .ldj-carehub-ruleout__label {
+    margin: 0 0 12px;
+    font-size: 12px;
+    line-height: 1.3;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ldj-text);
+    font-weight: 700;
   }
 
   .ldj-carehub-ruleout__title,
   .ldj-carehub-sectionhead__title {
-    margin: 0 0 10px;
-    font-size: 24px;
-    line-height: 1.1;
+    margin: 0 0 14px;
+    font-size: 26px;
+    line-height: 1.15;
     font-weight: 700;
     letter-spacing: -0.02em;
     color: var(--ldj-text);
@@ -294,7 +301,8 @@
 
   .ldj-carehub-ruleout__text,
   .ldj-carehub-ruleout__note {
-    margin: 0;
+    margin: 0 auto;
+    max-width: 680px;
     font-size: 15px;
     line-height: 1.65;
     color: var(--ldj-text);
@@ -302,19 +310,32 @@
   }
 
   .ldj-carehub-ruleout__list {
-    margin: 18px 0;
-    padding-left: 18px;
+    max-width: 680px;
+    margin: 22px auto;
+    padding-left: 20px;
+    text-align: left;
   }
 
   .ldj-carehub-ruleout__list li {
-    margin-bottom: 8px;
-    line-height: 1.6;
+    margin-bottom: 10px;
+    font-size: 15px;
+    line-height: 1.65;
     color: var(--ldj-text);
     font-weight: 400;
   }
 
+  .ldj-carehub-ruleout__list li:last-child {
+    margin-bottom: 0;
+  }
+
   .ldj-carehub-sectionhead {
-    margin-bottom: 24px;
+    max-width: 760px;
+    margin: 0 auto 24px;
+    text-align: center;
+  }
+
+  .ldj-carehub-sectionhead__title {
+    margin-bottom: 0;
   }
 
   .ldj-carehub-grid {
@@ -326,7 +347,6 @@
 
   .ldj-carehub-card {
     background: var(--ldj-card-bg);
-    box-shadow: var(--ldj-shadow);
     overflow: hidden;
   }
 
@@ -345,8 +365,8 @@
 
   .ldj-carehub-card__head {
     display: grid;
-    grid-template-columns: 56px minmax(0, 1fr) 24px;
-    gap: 16px;
+    grid-template-columns: 52px minmax(0, 1fr) 22px;
+    gap: 14px;
     align-items: center;
     padding: 20px;
   }
@@ -359,31 +379,17 @@
 
   .ldj-carehub-card__title {
     margin: 0;
-    font-size: 20px;
-    line-height: 1.12;
+    font-size: 19px;
+    line-height: 1.18;
     font-weight: 700;
     letter-spacing: -0.02em;
     color: var(--ldj-text);
   }
 
-  .ldj-carehub-card__excerpt {
-    margin: 0;
-    font-size: 14px;
-    line-height: 1.55;
-    color: var(--ldj-text);
-    font-weight: 400;
-    display: -webkit-box;
-    -webkit-line-clamp: 3;
-    line-clamp: 3;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-  }
-
   .ldj-carehub-card__icon {
     position: relative;
-    width: 24px;
-    height: 24px;
-    margin-top: 0;
+    width: 22px;
+    height: 22px;
     flex-shrink: 0;
   }
 
@@ -421,11 +427,11 @@
 
   .ldj-carehub-card__content {
     overflow: hidden;
-    padding: 0 20px 0;
+    padding: 0 20px;
   }
 
   .ldj-carehub-card.is-open .ldj-carehub-card__content {
-    padding: 0 20px 20px;
+    padding-bottom: 22px;
   }
 
   .ldj-carehub-card__content p {
@@ -436,14 +442,8 @@
     font-weight: 400;
   }
 
-  .ldj-carehub-card__content strong,
-  .ldj-carehub-ruleout__list strong {
-    color: var(--ldj-text);
-    font-weight: 700;
-  }
-
   .ldj-carehub-card__content ul {
-    margin: 0 0 14px;
+    margin: 0;
     padding-left: 18px;
   }
 
@@ -455,16 +455,26 @@
     font-weight: 400;
   }
 
+  .ldj-carehub-card__content li:last-child,
+  .ldj-carehub-card__content p:last-child {
+    margin-bottom: 0;
+  }
+
+  .ldj-carehub-card__content strong,
+  .ldj-carehub-ruleout__list strong {
+    color: var(--ldj-text);
+    font-weight: 700;
+  }
+
   .ldj-carehub-swatch {
     display: block;
     border-radius: 999px;
-    width: 56px;
-    height: 56px;
+    width: 52px;
+    height: 52px;
     background-color: #f5f3f1;
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
-    box-shadow: var(--ldj-swatch-shadow);
   }
 
   .ldj-carehub-swatch--silk     { background-image: url("swatches/silk.png"); }
@@ -477,11 +487,11 @@
 
   @media (hover: hover) {
     .ldj-carehub-card {
-      transition: transform 220ms ease, box-shadow 220ms ease;
+      transition: transform 220ms ease;
     }
 
     .ldj-carehub-card:hover {
-      transform: translateY(-4px);
+      transform: translateY(-3px);
     }
   }
 
@@ -493,16 +503,57 @@
 
   @media (max-width: 767px) {
     .ldj-carehub-page {
-      --ldj-gap: 18px;
+      --ldj-gap: 16px;
       padding: 40px 16px 56px;
+    }
+
+    .ldj-carehub-hero,
+    .ldj-carehub-ruleout,
+    .ldj-carehub-sectionhead {
+      margin-left: 0;
+      margin-right: 0;
+      text-align: left;
+    }
+
+    .ldj-carehub-hero {
+      margin-bottom: 40px;
     }
 
     .ldj-carehub-title {
       font-size: 42px;
+      line-height: 0.96;
+    }
+
+    .ldj-carehub-intro,
+    .ldj-carehub-ruleout__text,
+    .ldj-carehub-ruleout__note {
+      margin-left: 0;
+      margin-right: 0;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .ldj-carehub-ruleout {
+      margin-bottom: 48px;
     }
 
     .ldj-carehub-ruleout__inner {
-      padding: 22px 18px;
+      padding: 24px 18px;
+    }
+
+    .ldj-carehub-ruleout__title,
+    .ldj-carehub-sectionhead__title {
+      font-size: 24px;
+      line-height: 1.15;
+    }
+
+    .ldj-carehub-ruleout__list {
+      margin-left: 0;
+      margin-right: 0;
+    }
+
+    .ldj-carehub-sectionhead {
+      margin-bottom: 20px;
     }
 
     .ldj-carehub-grid {
@@ -510,33 +561,33 @@
     }
 
     .ldj-carehub-card__head {
-      grid-template-columns: 50px minmax(0, 1fr) 22px;
+      grid-template-columns: 48px minmax(0, 1fr) 22px;
       gap: 12px;
-      align-items: center;
       padding: 18px;
     }
 
     .ldj-carehub-swatch {
-      width: 50px;
-      height: 50px;
+      width: 48px;
+      height: 48px;
     }
 
     .ldj-carehub-card__title {
-      font-size: 19px;
-    }
-
-    .ldj-carehub-card__excerpt,
-    .ldj-carehub-card__content p,
-    .ldj-carehub-card__content li {
-      font-size: 13px;
+      font-size: 18px;
+      line-height: 1.2;
     }
 
     .ldj-carehub-card__content {
-      padding: 0 18px 0;
+      padding: 0 18px;
     }
 
     .ldj-carehub-card.is-open .ldj-carehub-card__content {
-      padding: 0 18px 18px;
+      padding-bottom: 20px;
+    }
+
+    .ldj-carehub-card__content p,
+    .ldj-carehub-card__content li {
+      font-size: 14px;
+      line-height: 1.6;
     }
   }
 </style>
@@ -557,3 +608,4 @@
     });
   })();
 </script>
+```
